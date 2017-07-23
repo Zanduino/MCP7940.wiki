@@ -19,6 +19,6 @@
 [setAlarm()](https://github.com/SV-Zanshin/MCP7940/wiki/setAlarm())  
 [clearAlarm()](https://github.com/SV-Zanshin/MCP7940/wiki/clearAlarm())  
 ## Public Variables
---none--  
+ 
 ## Example Programs
 [SetAndCalibrate.ino](https://github.com/SV-Zanshin/MCP7940/wiki/SetAndCalibrate.ino)  
