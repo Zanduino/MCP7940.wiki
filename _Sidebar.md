@@ -8,3 +8,17 @@
 [deviceStart()](https://github.com/SV-Zanshin/MCP7940/wiki/deviceStart())  
 [deviceStop()](https://github.com/SV-Zanshin/MCP7940/wiki/deviceStop())  
 [now()](https://github.com/SV-Zanshin/MCP7940/wiki/now())  
+[adjust()](https://github.com/SV-Zanshin/MCP7940/wiki/adjust())  
+[calibrate()](https://github.com/SV-Zanshin/MCP7940/wiki/calibrate())  
+[weekdayRead()](https://github.com/SV-Zanshin/MCP7940/wiki/weekdayRead())  
+[weekdayWrite()](https://github.com/SV-Zanshin/MCP7940/wiki/weekdayWrite())  
+[readRAM()](https://github.com/SV-Zanshin/MCP7940/wiki/readRAM())  
+[writeRAM()](https://github.com/SV-Zanshin/MCP7940/wiki/writeRAM())  
+[setMFP()](https://github.com/SV-Zanshin/MCP7940/wiki/setMFP())  
+[getMFP()](https://github.com/SV-Zanshin/MCP7940/wiki/getMFP())  
+[setAlarm()](https://github.com/SV-Zanshin/MCP7940/wiki/setAlarm())  
+[clearAlarm()](https://github.com/SV-Zanshin/MCP7940/wiki/clearAlarm())  
+## Public Variables
+-none-    
+## Example Programs
+[SetAndCalibrate.ino](https://github.com/SV-Zanshin/MCP7940/wiki/SetAndCalibrate.ino)  
