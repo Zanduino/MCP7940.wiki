@@ -9,5 +9,5 @@ Apart from performing as a real-time clock, the MCP4790 has 64 Bytes of SRAM ava
 The MCP7940 allows for software trimming and the library has functions which support fine-tuning the RTC.
 
 ## Example Programs
-See the wiki list of example programs to right
+See the wiki list of example programs to right, which contain sample breadboard layouts and detailed descriptions
 
