@@ -4,10 +4,10 @@ The DateTime class encompasses the definitions needed to store and manipulate a 
 Several methods can be used to instantiate this class depending upon what format the datetime that one has is in:
 ***
     DateTime now1(unixtime);                // Use https://en.wikipedia.org/wiki/Unix_time
-    DateTime now2(2017,03,23,8,44,20);      // Instantiate to 2017-03-23 08:44:20
-    DateTime now3(now2);                    // Instantiate from another DateTime instance
-    DateTime now4(__DATE__,__TIME__);       // Instantiate using compile date/time
-    DateTime now4(F(__DATE__),F(__TIME__)); // Instantiate using progmem loaded compile date/time
+    DateTime now2(2017,03,23,8,44,20);      // Use 2017-03-23 08:44:20
+    DateTime now3(now2);                    // Use another DateTime instance
+    DateTime now4(__DATE__,__TIME__);       // Use compile date/time
+    DateTime now4(F(__DATE__),F(__TIME__)); // Use progmem loaded compile date/time
 
 The stored values can be manipulated by:
 ***
@@ -15,7 +15,7 @@ The stored values can be manipulated by:
     now1 = now1 + TimeSpan                  // add a timespan class value
     now1 = now1 - TimeSpan                  // add a timespan class value
 
-And finally the following mehods exist to retrieve component information from an instance of the class:
+And finally the following methods exist to retrieve component information from an instance of the class:
 ***
     Serial.print(now1.year());              // Extract year from DateTime
     Serial.print(now1.month());             // Extract month from DateTime
