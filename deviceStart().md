@@ -1,5 +1,3 @@
-## deviceStart();
-
 This function will start the oscillator and has no effect if the oscillator is already running. It returns a boolean value as true if the oscillator was successfully started. A false is returned if the oscillator is not started as can be the case if the crystal is missing or the capacitors are not correctly specified. This function is also called automatically when [adjust()](https://github.com/SV-Zanshin/MCP7940/wiki/adjust()) is used.
 
 ***
