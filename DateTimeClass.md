@@ -3,7 +3,7 @@ The DateTime class encompasses the definitions needed to store and manipulate a 
 
 Several methods can be used to instantiate this class depending upon what format the datetime that one has is in:
 ***
-    DateTime now1(unixtime);                // Use unix time https://en.wikipedia.org/wiki/Unix_time
+    DateTime now1(unixtime);                // Use https://en.wikipedia.org/wiki/Unix_time
     DateTime now2(2017,03,23,8,44,20);      // Instantiate to 2017-03-23 08:44:20
     DateTime now3(now2);                    // Instantiate from another DateTime instance
     DateTime now4(__DATE__,__TIME__);       // Instantiate using compile date/time
