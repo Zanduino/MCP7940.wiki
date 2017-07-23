@@ -1,5 +1,3 @@
-## deviceStop();
-
 This function will stop the oscillator and has no effect if the oscillator is already stopped. It returns a boolean value representing the oscillator state, If the value is true then the oscillator was not stopped.
 
 ***
