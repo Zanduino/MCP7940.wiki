@@ -3,7 +3,7 @@
 [Installation](https://github.com/SV-Zanshin/MCP7940/wiki/Installation)  
 [Class Instantiation](https://github.com/SV-Zanshin/MCP7940/wiki/Class-Instantiation)  
 ## Public Functions
-[ScanForDevices()](https://github.com/SV-Zanshin/MCP7940/wiki/MCP7940())  
+[begin()](https://github.com/SV-Zanshin/MCP7940/wiki/begin())  
 ## Public Variables
 [ThermometersFound](https://github.com/SV-Zanshin/MCP7940/wiki/ThermometersFound)  
 ## Example Programs
