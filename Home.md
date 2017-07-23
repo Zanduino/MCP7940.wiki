@@ -8,6 +8,6 @@ The [MCP7940 Datasheet](http://ww1.microchip.com/downloads/en/DeviceDoc/20002292
 Apart from performing as a real-time clock, the MCP4790 has 64 Bytes of SRAM available for use and features 2 separate alarms that can be set to be recurring or a single use. The alarm state can either be checked using the library or can pull down the the MFP (multi-function pin) for a hard interrupt or other hardware action.
 The MCP7940 allows for software trimming and the library has functions which support fine-tuning the RTC.
 
-## Sample Programs
-See the wiki list of sample programs
+## Example Programs
+See the wiki list of example programs to right
 
