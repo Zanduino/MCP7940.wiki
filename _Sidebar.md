@@ -2,8 +2,8 @@
 [Overview](https://github.com/SV-Zanshin/MCP7940/wiki)  
 [Installation](https://github.com/SV-Zanshin/MCP7940/wiki/Installation)  
 [Class Instantiation](https://github.com/SV-Zanshin/MCP7940/wiki/Class-Instantiation)  
-[DateTime Class](https://github.com/SV-Zanshin/MCP7940/wiki/DateTimeClass)  
-[TimeSpan Class](https://github.com/SV-Zanshin/MCP7940/wiki/TimeSpanClass)  
+[DateTime Helper Class](https://github.com/SV-Zanshin/MCP7940/wiki/DateTimeClass)  
+[TimeSpan Helper Class](https://github.com/SV-Zanshin/MCP7940/wiki/TimeSpanClass)  
 ## Public Functions
 [begin()](https://github.com/SV-Zanshin/MCP7940/wiki/begin())  
 [deviceStatus()](https://github.com/SV-Zanshin/MCP7940/wiki/deviceStatus())  
