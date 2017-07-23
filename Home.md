@@ -8,7 +8,6 @@ The [MCP7940 Datasheet](http://ww1.microchip.com/downloads/en/DeviceDoc/20002292
 Apart from performing as a real-time clock, the MCP4790 has 64 Bytes of SRAM available for use and features 2 separate alarms that can be set to be recurring or a single use. The alarm state can either be checked using the library or can pull down the the MFP (multi-function pin) for a hard interrupt or other hardware action.
 The MCP7940 allows for software trimming and the library has functions which support fine-tuning the RTC.
 
-## Description
-A detailed library description and further details are available at the GitHub [MCP7940 Wiki](https://github.com/SV-Zanshin/MCP7940/wiki)
+## Sample Programs
+See the wiki list of sample programs
 
-![Zanshin Logo](https://www.sv-zanshin.com/r/images/site/gif/zanshinkanjitiny.gif) <img src="https://www.sv-zanshin.com/r/images/site/gif/zanshintext.gif" width="75"/>
