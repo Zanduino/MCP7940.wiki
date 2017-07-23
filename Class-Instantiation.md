@@ -1,5 +1,3 @@
-## MC7940;
-
 The MCP7940 class has no parameters. It uses I2C where the 2 wires are predefined and has a fixed I2C address. Instantiating the class does not check to see if the MCP7940 is actually present, that is done as part of the [begin()](https://github.com/SV-Zanshin/MCP7940/wiki/begin()) method.
 
 ***
