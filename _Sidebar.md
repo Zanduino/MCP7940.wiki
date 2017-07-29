@@ -20,9 +20,11 @@
 [setMFP()](https://github.com/SV-Zanshin/MCP7940/wiki/setMFP())  
 [getMFP()](https://github.com/SV-Zanshin/MCP7940/wiki/getMFP())  
 [setAlarm()](https://github.com/SV-Zanshin/MCP7940/wiki/setAlarm())  
+[getAlarm()](https://github.com/SV-Zanshin/MCP7940/wiki/getAlarm())  
+[setAlarmState()](https://github.com/SV-Zanshin/MCP7940/wiki/setAlarmState())  
+[getAlarmState()](https://github.com/SV-Zanshin/MCP7940/wiki/getAlarmState())  
 [clearAlarm()](https://github.com/SV-Zanshin/MCP7940/wiki/clearAlarm())  
 ## Public Variables
 -none-    
 ## Example Programs
 [SetAndCalibrate.ino](https://github.com/SV-Zanshin/MCP7940/wiki/SetAndCalibrate.ino)  
-[CalibrateFromGPS.ino](https://github.com/SV-Zanshin/MCP7940/wiki/CalibrateFromGPS.ino)  
