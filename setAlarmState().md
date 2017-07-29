@@ -1,4 +1,4 @@
-This function is set or reset an alarm's state to ON or OFF.  If the condition that triggered an alarm, e.g. if the alarm is set to go off whenever the hour is 5, and the trigger remains true then it will automatically be re-set to ON if turned OFF. After being triggered, an alarm only goes to OFF if this function is called to reset it or the alarm is reset via a call to [setAlarm()](https://github.com/SV-Zanshin/MCP7940/wiki/setAlarmS()).
+This function is set or reset an alarm's state to ON or OFF.  If the condition that triggered an alarm, e.g. if the alarm is set to go off whenever the hour is 5, and the trigger remains true then it will automatically be re-set to ON if turned OFF. After being triggered, an alarm only goes to OFF if this function is called to reset it or the alarm is reset via a call to [setAlarm()](https://github.com/SV-Zanshin/MCP7940/wiki/setAlarm()).
 
 ***
 
