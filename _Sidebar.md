@@ -24,10 +24,10 @@
 [setAlarmState()](https://github.com/SV-Zanshin/MCP7940/wiki/setAlarmState())  
 [getAlarmState()](https://github.com/SV-Zanshin/MCP7940/wiki/getAlarmState())  
 [clearAlarm()](https://github.com/SV-Zanshin/MCP7940/wiki/clearAlarm())  
-[getSQWSpeed()](https://github.com/SV-Zanshin/MCP7940/wiki/getSQWSpeed())
-[setSQWSpeed()](https://github.com/SV-Zanshin/MCP7940/wiki/setSQWSpeed())
-[setSQWState()](https://github.com/SV-Zanshin/MCP7940/wiki/setSQWState())
-[getSQWState()](https://github.com/SV-Zanshin/MCP7940/wiki/getSQWState())
+[getSQWSpeed()](https://github.com/SV-Zanshin/MCP7940/wiki/getSQWSpeed())  
+[setSQWSpeed()](https://github.com/SV-Zanshin/MCP7940/wiki/setSQWSpeed())  
+[setSQWState()](https://github.com/SV-Zanshin/MCP7940/wiki/setSQWState())  
+[getSQWState()](https://github.com/SV-Zanshin/MCP7940/wiki/getSQWState())  
 ## Public Variables
 -none-    
 ## Example Programs
