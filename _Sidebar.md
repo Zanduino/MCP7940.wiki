@@ -28,3 +28,4 @@
 -none-    
 ## Example Programs
 [SetAndCalibrate.ino](https://github.com/SV-Zanshin/MCP7940/wiki/SetAndCalibrate.ino)  
+[SetAlarms.ino](https://github.com/SV-Zanshin/MCP7940/wiki/SetAlarms.ino)  
