@@ -27,7 +27,12 @@
 [getSQWSpeed()](https://github.com/SV-Zanshin/MCP7940/wiki/getSQWSpeed())  
 [setSQWSpeed()](https://github.com/SV-Zanshin/MCP7940/wiki/setSQWSpeed())  
 [setSQWState()](https://github.com/SV-Zanshin/MCP7940/wiki/setSQWState())  
-[getSQWState()](https://github.com/SV-Zanshin/MCP7940/wiki/getSQWState())  
+[getPowerFail()](https://github.com/SV-Zanshin/MCP7940/wiki/getPowerFail())  
+[clearPowerFail()](https://github.com/SV-Zanshin/MCP7940/wiki/clearPowerFail())  
+[getBattery()](https://github.com/SV-Zanshin/MCP7940/wiki/getBattery())  
+[setBattery()](https://github.com/SV-Zanshin/MCP7940/wiki/setBattery())  
+[getPowerDown()](https://github.com/SV-Zanshin/MCP7940/wiki/getPowerDown())  
+[getPowerUp()](https://github.com/SV-Zanshin/MCP7940/wiki/getPowerUp())  
 ## Public Variables
 -none-    
 ## Example Programs
