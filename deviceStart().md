@@ -1,4 +1,4 @@
-This function will start the oscillator and has no effect if the oscillator is already running. It returns a boolean value as true if the oscillator was successfully started. A false is returned if the oscillator is not started as can be the case if the crystal is missing or the capacitors are not correctly specified. This function is also called automatically when [adjust()](https://github.com/SV-Zanshin/MCP7940/wiki/adjust()) is used.
+This function will start the oscillator return the boolean state of the MCP7940 after starting; the value will be false if the oscillator could not be started. The function has no effect if the oscillator is already running. Problems with starting should only occur if the crystal is missing or defective or the capacitors are not correctly specified. The other method to start the MCP7940 is to use the [adjust()](https://github.com/SV-Zanshin/MCP7940/wiki/adjust()) function.
 
 ***
 
@@ -16,3 +16,4 @@ This function will start the oscillator and has no effect if the oscillator is a
       Serial.println("Turning on oscillator.");
       if(!MCP7940.deviceStart) Serial.println("Error, unable to start oscillator");
     ...
+    } // of setup
