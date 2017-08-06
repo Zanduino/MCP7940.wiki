@@ -1,7 +1,7 @@
 The DateTime class (as well as the related [TimeSpan class](https://github.com/SV-Zanshin/MCP7940/wiki/TimeSpanClass)) have been taken from Adafruit's [RTClib](https://github.com/adafruit/RTClib) which in turn was forked from Jeelab's [RTClib](https://github.com/jcw/rtclib).
 The DateTime class encompasses the definitions needed to store and manipulate a date with time. It does not cater for time zones or fractions of a second or leapseconds, but does handle leap years.
 
-Several methods can be used to instantiate this class depending upon what format the datetime that one has is in:
+Several methods can be used to instantiate this class with a datetime:
 ***
     DateTime now1(unixtime);                // Use https://en.wikipedia.org/wiki/Unix_time
     DateTime now2(2017,03,23,8,44,20);      // Use 2017-03-23 08:44:20
@@ -11,9 +11,9 @@ Several methods can be used to instantiate this class depending upon what format
 
 The stored values can be manipulated by:
 ***
-    now1 = now1 + now2;                     // Subtract DateTime
+    now1 = now1 + now2;                     // add DateTime
     now1 = now1 + TimeSpan                  // add a timespan class value
-    now1 = now1 - TimeSpan                  // add a timespan class value
+    now1 = now1 - TimeSpan                  // subtract a timespan class value
 
 And finally the following methods exist to retrieve component information from an instance of the class:
 ***
