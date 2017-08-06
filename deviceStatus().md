@@ -1,4 +1,4 @@
-This function returns a boolean value, it is set to true when the oscillator is turned off and returns false when the oscillator is turned off or otherwise not running. By default the MCP7940 is turned off on power-up and the oscillator must explicitly be turned on to start the RTC. This is done using either [deviceStart()](https://github.com/SV-Zanshin/MCP7940/wiki/deviceStart()) or setting the time using [adjust()](https://github.com/SV-Zanshin/MCP7940/wiki/adjust()).
+Returns a boolean value set to true when the oscillator is turned on and returns false when the oscillator is turned off or otherwise not running. By default the MCP7940 is turned off on power-up and the oscillator must explicitly be turned on to start the RTC. This is done using either [deviceStart()](https://github.com/SV-Zanshin/MCP7940/wiki/deviceStart()) or setting the time using [adjust()](https://github.com/SV-Zanshin/MCP7940/wiki/adjust()).
 
 ***
 
@@ -14,5 +14,9 @@ This function returns a boolean value, it is set to true when the oscillator is 
         delay(1000);
       } // of loop until device is located
       Serial.print("The oscillator is turned ");
-      if(MCP7940.deviceStatus) Serial.println("ON"); else Serial.println("OFF");
+      if(MCP7940.deviceStatus) 
+        Serial.println("ON"); 
+      else 
+        Serial.println("OFF");
     ...
+    } // of setup
