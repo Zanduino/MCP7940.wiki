@@ -1,4 +1,4 @@
-This function is used to set the MCP7940's MFP pin. This is a multifunction pin output pin that can be set to either output a square wave or to be set to either high or low when an alarm or other condition occurs. It can only be set manually when not being used for either of the aforementioned purposes and attempting to set the value when it is in use as a square wave output or for either of the two builtin alarms will result in nothing happening. 
+This function is used to set the MCP7940's MFP pin. This is a multifunction pin that can be set to either output a square wave or to be set to either high/low when an alarm or other condition occurs. It can be set manually using this function when it is _not_ being used as a square-wave output or in an alarm, in which case calls to this function are ignored.  
 Although the MCP7940 allows the alarm condition to be asserted as either high or low, the library uses high condition as the default, unasserted, condition and when an alarm is triggered the pin will be pull low.
 
 ***
