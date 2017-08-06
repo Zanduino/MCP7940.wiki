@@ -15,5 +15,5 @@ This function is set or reset an alarm's state to ON or OFF.  If the condition t
      uint8_t alarmType;
      MCP7940.setAlarm(0,7,DateTime(2017,8,5,18,30,0)); // Alarm 0 triggers at 18:30:00 on 2017-08-05
      while (MCP7940.getMFP()); // loop until an alarm is triggered
-     setAlarmState(0,false); // Turn off the alarm
+     MCP7940.setAlarmState(0,false); // Turn off the alarm
     ...
