@@ -1,4 +1,4 @@
-Function reads either a single byte or a number of consecutive bytes from the MCP7940's 64 bytes of SRAM memory. 
+Function reads either a single byte or a number of consecutive bytes from the MCP7940's 64 bytes of SRAM memory. Addressing outside of the 64 byte space results in undefined data being returned.
 
 ***
 
