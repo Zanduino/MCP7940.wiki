@@ -1,5 +1,4 @@
-This function is used to set the RTC date and time. If called with no parameters then the last compile date and time of the library header is used to set the RTC.  Otherwise it needs to be called with an instance of the [DateTime class](https://github.com/SV-Zanshin/MCP7940/wiki/DateTimeClass) to set the clock.
-The internal oscillator is started after setting the RTC using [deviceStart()](https://github.com/SV-Zanshin/MCP7940/wiki/deviceStart()).
+This function is used to set the RTC date and time. When called with no parameters the last compile date and time of the library header file is used to set the RTC.  Otherwise it needs to be called using a [DateTime class](https://github.com/SV-Zanshin/MCP7940/wiki/DateTimeClass) instance in order to set the clock.
 
 ***
 
@@ -22,7 +21,7 @@ The internal oscillator is started after setting the RTC using [deviceStart()](h
       Serial.print("Hour:   ");Serial.println(now.hour());
       Serial.print("Minute: ");Serial.println(now.minute());
       Serial.print("Second: ");Serial.println(now.second());
-      MCP7940.adjust(DateTime(2000,1,1,18,19,20));; // Set the RTC to "2000-01-01 18:19:20"
+      MCP7940.adjust(DateTime(2017,8,5,18,19,20));; // Set the RTC to "2017-08-05 18:19:20"
       Serial.print("Year:   ");Serial.println(now.year());
       Serial.print("Month:  ");Serial.println(now.month());
       Serial.print("Day:    ");Serial.println(now.day());
@@ -30,3 +29,4 @@ The internal oscillator is started after setting the RTC using [deviceStart()](h
       Serial.print("Minute: ");Serial.println(now.minute());
       Serial.print("Second: ");Serial.println(now.second());
     ...
+    } // of setup
