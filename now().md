@@ -1,4 +1,4 @@
-This function returns the current RTC date and time as a "DateTime" class. See [DateTime Class](https://github.com/SV-Zanshin/MCP7940/wiki/DateTimeClass) for additional details about the class.
+This function returns the current RTC date and time as a "[DateTime Class](https://github.com/SV-Zanshin/MCP7940/wiki/DateTimeClass)" class. It is the only function that reads the RTC datetime value.
 
 ***
 
@@ -13,11 +13,12 @@ This function returns the current RTC date and time as a "DateTime" class. See [
         Serial.println("Unable to find MCP7940. Checking again in 1 second.");
         delay(1000);
       } // of loop until device is located
-      DateTime now = MCP7940.now(); // get the date and time
-      Serial.print("Year:   ");Serial.println(now.year());
-      Serial.print("Month:  ");Serial.println(now.month());
-      Serial.print("Day:    ");Serial.println(now.day());
-      Serial.print("Hour:   ");Serial.println(now.hour());
-      Serial.print("Minute: ");Serial.println(now.minute());
-      Serial.print("Second: ");Serial.println(now.second());
+      DateTime now = MCP7940.now(); // get the date and time from RTC
+      Serial.print("Year:   "); Serial.println(now.year());
+      Serial.print("Month:  "); Serial.println(now.month());
+      Serial.print("Day:    "); Serial.println(now.day());
+      Serial.print("Hour:   "); Serial.println(now.hour());
+      Serial.print("Minute: "); Serial.println(now.minute());
+      Serial.print("Second: "); Serial.println(now.second());
     ...
+    } // of setup
