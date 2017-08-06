@@ -1,4 +1,4 @@
-Function writes either a single byte or a number of consecutive bytes to the MCP7940's 64 bytes of SRAM memory. 
+Function writes either a single byte or a number of consecutive bytes to the MCP7940's 64 bytes of SRAM memory. Writes outside of the valid address space are ignored.
 
 ***
 
