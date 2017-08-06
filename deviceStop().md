@@ -1,4 +1,4 @@
-This function will stop the oscillator and has no effect if the oscillator is already stopped. It returns a boolean value representing the oscillator state, If the value is true then the oscillator was not stopped.
+This function will stop the oscillator and has no effect if the oscillator is already stopped. The optional boolean return value is set to the state of the oscillator after this function; it will return true only if the oscillator could not be stopped and is still running.
 
 ***
 
