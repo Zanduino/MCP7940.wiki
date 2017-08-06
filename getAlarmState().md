@@ -14,6 +14,6 @@ This function returns whether the specified alarm is turned on or off. Once turn
       } // of loop until device is located
      uint8_t alarmType;
      MCP7940.setAlarm(0,7,DateTime(2017,8,5,18,30,0)); // Alarm 0 triggers at 18:30:00 on 2017-08-05
-     while (!getAlarmState(0)); // loop until the alarm 0 is triggered
-     setAlarmState(0,false); // Turn off the alarm
+     while (!MCP7940.getAlarmState(0)); // loop until the alarm 0 is triggered
+     MCP7940.setAlarmState(0,false); // Turn off the alarm
     ...
