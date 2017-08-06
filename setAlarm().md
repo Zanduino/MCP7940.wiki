@@ -47,7 +47,7 @@ There are two alarms, numbered 0 and 1. Each alarm can be set to trigger at a sp
         Serial.println("Unable to find MCP7940. Checking again in 1 second.");
         delay(1000);
       } // of loop until device is located
-     MCP7940.setAlarm(0,7,DateTime(2017,8,5,18,30,0)); // Alarm 0 triggers at 18:30:00 on 2017-08-05
-     MCP7940.setAlarm(1,2,DateTime(2017,8,5,18,30,0)); // Alarm 1 triggers every time the hour is 18
+     MCP7940.setAlarm(0,7,DateTime(2017,8,5,18,30,0)); // 0 triggers at 18:30:00 on 2017-08-05
+     MCP7940.setAlarm(1,2,DateTime(2017,8,5,18,30,0)); // 1 triggers every time the hour is 18
      while (MCP7940.getMFP()); // loop until an alarm is triggered
     ...
