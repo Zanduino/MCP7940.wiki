@@ -4,8 +4,7 @@ Function returns the value of the MCP7940's trim buffer. This is a software fine
 ### Example:
 
     ...
-    MCP7940_Class MCP7940;        // Create an instance of the MCP7940
-    DateTime      NewDateAndTime; // hold a DateTime value
+    MCP7940_Class MCP7940; // Create an instance of the MCP7940
     ...
       Serial.print("Trim value is ");
       Serial.print(MCP7940.getCalibrationTrim()*2);
