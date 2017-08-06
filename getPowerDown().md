@@ -20,7 +20,7 @@ This function will return a "[DateTime](https://github.com/SV-Zanshin/MCP7940/wi
        DateTime failureTime = MCP7940.getPowerDown();
        char inputBuffer[40];
        sprintf(inputBuffer,"Power failed at ????-%02d-%02d %02d:%02d:??",
-               now.month(), now.day(), now.hour(), now.minute());
+       failureTime.month(), failureTime.day(), failureTime.hour(), failureTime.minute());
        Serial.println(inputBuffer);
      } // of if-then a power failure occurred
     ...
