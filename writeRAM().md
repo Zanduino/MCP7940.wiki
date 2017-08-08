@@ -1,4 +1,4 @@
-Function writes either a single byte or a number of consecutive bytes to the MCP7940's 64 bytes of SRAM memory. Writes outside of the valid address space are ignored.
+Function writes any data type to the MCP7940's 64 bytes of SRAM memory. Any writes outside of the valid address space are ignored. The option boolean return value is true when the write was successful otherwise false.
 ***
 ### Example:
     ...
@@ -6,13 +6,13 @@ Function writes either a single byte or a number of consecutive bytes to the MCP
     ...
       char buffer[13] = "Hello there!"; // create and fill a character buffer
       uint8_t singleByte = 123;
-      MCP7940.writeRAM(10,13,buffer); // write it to position 10 in the buffer
-      MCP7940.readRAM(10,13,buffer); // read it back from the MCP7940
+      MCP7940.writeRAM(10,buffer); // write it to position 10 in the buffer
+      MCP7940.readRAM(10,buffer); // read it back from the MCP7940
       Serial.print("Buffer is \"");
       Serial.print(buffer);
       Serial.println("\".");
       MCP7940.writeRAM(10,singleByte); // write it to position 10 in the buffer
-      singleByte = MCP7940.readRAM(10); // read it back from the MCP7940
+      MCP7940.readRAM(10,SingleByte); // read it back from the MCP7940
       Serial.print("Buffer is \"");
       Serial.print(buffer);
       Serial.println("\".");
