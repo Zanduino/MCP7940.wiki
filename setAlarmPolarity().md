@@ -5,12 +5,10 @@ Function is called to set the alarm pin polarity. It has one boolean parameter w
 <th>Polarity</th>
 <th># Alarms</th>
 <th>Description</th>
-<tr>
-<td>0</td><td>One</td><td>MFP high when no alarm, low on alarm</td>
-<td>1</td><td>One</td><td>MFP low when no alarm, high on alarm</td>
-<td>0</td><td>Two</td><td>MFP high when no or one alarm, low when both alarms off</td>
-<td>1</td><td>Two</td><td>MFP low when no alarm, high when either or both alarm triggered</td>
-</tr>
+<tr><td>0</td><td>One</td><td>MFP high when no alarm, low on alarm</td></tr>
+<tr><td>1</td><td>One</td><td>MFP low when no alarm, high on alarm</td></tr>
+<tr><td>0</td><td>Two</td><td>MFP high when no or one alarm, low when both alarms off</td></tr>
+<tr><td>1</td><td>Two</td><td>MFP low when no alarm, high when either or both alarm triggered</td></tr>
 </table>
 
 ***
