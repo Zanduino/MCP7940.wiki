@@ -12,6 +12,7 @@
 [now()](https://github.com/SV-Zanshin/MCP7940/wiki/now())  
 [adjust()](https://github.com/SV-Zanshin/MCP7940/wiki/adjust())  
 [calibrate()](https://github.com/SV-Zanshin/MCP7940/wiki/calibrate())  
+[calibrateOrAdjust()](https://github.com/SV-Zanshin/MCP7940/wiki/calibrateOrAdjust())  
 [getCalibrationTrim()](https://github.com/SV-Zanshin/MCP7940/wiki/getCalibrationTrim())  
 [weekdayRead()](https://github.com/SV-Zanshin/MCP7940/wiki/weekdayRead())  
 [weekdayWrite()](https://github.com/SV-Zanshin/MCP7940/wiki/weekdayWrite())  
