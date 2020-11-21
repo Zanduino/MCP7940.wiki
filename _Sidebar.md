@@ -42,4 +42,5 @@
 [SetAlarms.ino](https://github.com/SV-Zanshin/MCP7940/wiki/SetAlarms.ino)  
 [SquareWave.ino](https://github.com/SV-Zanshin/MCP7940/wiki/SquareWave.ino)  
 [TestBatteryBackup.ino](https://github.com/SV-Zanshin/MCP7940/wiki/TestBatteryBackup.ino)  
+[SimpleBatteryBackup.ino](https://github.com/SV-Zanshin/MCP7940/wiki/SimpleBatteryBackup.ino)  
 [AccessMemory.ino](https://github.com/SV-Zanshin/MCP7940/wiki/AccessMemory.ino)
