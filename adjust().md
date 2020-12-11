@@ -1,4 +1,4 @@
-This function is used to set the RTC date and time. When called with no parameters the last compile date and time of the library header file is used to set the RTC.  Otherwise it needs to be called using a [DateTime class](https://github.com/SV-Zanshin/MCP7940/wiki/DateTimeClass) instance in order to set the clock.
+This function is used to set the RTC date and time. When called with no parameters the last compile date and time of the library header file is used to set the RTC.  Otherwise it needs to be called using a [DateTime class](https://github.com/Zanduino/MCP7940/wiki/DateTimeClass) instance in order to set the clock.
 
 ***
 

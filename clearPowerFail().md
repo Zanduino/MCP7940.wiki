@@ -1,5 +1,5 @@
 _(**MCP7940N only**)_  
-Once a power failure occurs the failure flag is set and the datetime when the failure occurred and when the power was restored is store. These values remain in memory and are not overwritten even if subsequent power failures occur and they are only cleared using this function. The state of the power failure flag can be checked with [getPowerFail](https://github.com/SV-Zanshin/MCP7940/wiki/getPowerFail()).
+Once a power failure occurs the failure flag is set and the datetime when the failure occurred and when the power was restored is store. These values remain in memory and are not overwritten even if subsequent power failures occur and they are only cleared using this function. The state of the power failure flag can be checked with [getPowerFail](https://github.com/Zanduino/MCP7940/wiki/getPowerFail()).
 
 ***
 

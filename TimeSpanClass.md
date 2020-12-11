@@ -1,4 +1,4 @@
-The TimeSpan class (as well as the related [DateTime class](https://github.com/SV-Zanshin/MCP7940/wiki/DateTimeClass)) have been taken from Adafruit's [RTClib](https://github.com/adafruit/RTClib) which in turn was forked from Jeelab's [RTClib](https://github.com/jcw/rtclib).
+The TimeSpan class (as well as the related [DateTime class](https://github.com/Zanduino/MCP7940/wiki/DateTimeClass)) have been taken from Adafruit's [RTClib](https://github.com/adafruit/RTClib) which in turn was forked from Jeelab's [RTClib](https://github.com/jcw/rtclib).
 The TimeSpan class encompasses the definitions needed to store and manipulate a specific length of time without having a specific date/time.
 
 Several methods can be used to instantiate this class depending upon what format the span is defined:

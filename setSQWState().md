@@ -1,4 +1,4 @@
-This function is used to turn the square wave output on the MFP pin to on or off. The speed of the square wave output is set using [setSQWSpeed](https://github.com/SV-Zanshin/MCP7940/wiki/setSQWSpeed()) and retrieved using [getSQWSpeed](https://github.com/SV-Zanshin/MCP7940/wiki/getSQWSpeed()).
+This function is used to turn the square wave output on the MFP pin to on or off. The speed of the square wave output is set using [setSQWSpeed](https://github.com/Zanduino/MCP7940/wiki/setSQWSpeed()) and retrieved using [getSQWSpeed](https://github.com/Zanduino/MCP7940/wiki/getSQWSpeed()).
 
 ***
 

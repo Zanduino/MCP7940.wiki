@@ -1,4 +1,4 @@
-This function returns the frequency of the square wave output on the MFP. If the square wave signal is not enabled using the [setSQWState](https://github.com/SV-Zanshin/MCP7940/wiki/setSQWState()) function then this value is undefined. The integer return value is between 0 and 3 and the values represent speeds as shown below:
+This function returns the frequency of the square wave output on the MFP. If the square wave signal is not enabled using the [setSQWState](https://github.com/Zanduino/MCP7940/wiki/setSQWState()) function then this value is undefined. The integer return value is between 0 and 3 and the values represent speeds as shown below:
 <table>
  <th>Square Wave Speed</th>
  <th>Description</th>

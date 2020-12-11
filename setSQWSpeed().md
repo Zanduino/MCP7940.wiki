@@ -1,4 +1,4 @@
-This function sets the frequency of the square wave output on the MFP and can be set to a number from 0 to 3 as per the table below. Setting the speed does not enable the square wave output on the MFP, that needs to be done using  the [setSQWState](https://github.com/SV-Zanshin/MCP7940/wiki/setSQWState()) function. The current setting can be read using [getSQWSpeed](https://github.com/SV-Zanshin/MCP7940/wiki/getSQWSpeed()).
+This function sets the frequency of the square wave output on the MFP and can be set to a number from 0 to 3 as per the table below. Setting the speed does not enable the square wave output on the MFP, that needs to be done using  the [setSQWState](https://github.com/Zanduino/MCP7940/wiki/setSQWState()) function. The current setting can be read using [getSQWSpeed](https://github.com/Zanduino/MCP7940/wiki/getSQWSpeed()).
 <table>
  <th>Square Wave Speed</th>
  <th>Description</th>

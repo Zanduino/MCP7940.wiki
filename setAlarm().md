@@ -1,6 +1,6 @@
 SetAlarm(alarmNumber, alarmType, alarmDate [,alarmState])
 ***
-This function is used to set one of the 2 builtin alarms of the MCP7940. The library will pull the the MFP pin low when the alarm condition is reached, this can either trigger an event or an interrupt or the state of the pin can be queried using the [getMFP()](https://github.com/SV-Zanshin/MCP7940/wiki/getMFP()) function.  The pin will remain pulled low until the alarm condition is reset, which can be done by either overwriting the alarm or with the [clearAlarm()](https://github.com/SV-Zanshin/MCP7940/wiki/clearAlarm()) function, although if the alarm condition remains true when the alarm is cleared it will immediately be re-asserted.
+This function is used to set one of the 2 builtin alarms of the MCP7940. The library will pull the the MFP pin low when the alarm condition is reached, this can either trigger an event or an interrupt or the state of the pin can be queried using the [getMFP()](https://github.com/Zanduino/MCP7940/wiki/getMFP()) function.  The pin will remain pulled low until the alarm condition is reset, which can be done by either overwriting the alarm or with the [clearAlarm()](https://github.com/Zanduino/MCP7940/wiki/clearAlarm()) function, although if the alarm condition remains true when the alarm is cleared it will immediately be re-asserted.
 
 The "alarmState" is an optional parameter which defaults to "true" and specifies if the alarm is to be activated once set.
 

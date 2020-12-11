@@ -1,4 +1,4 @@
-This function returns whether the specified alarm is turned on or off. Once turned on, it is reset either through a call to [setAlarmState()](https://github.com/SV-Zanshin/MCP7940/wiki/setAlarmState()) or [setAlarm()](https://github.com/SV-Zanshin/MCP7940/wiki/setAlarm()).
+This function returns whether the specified alarm is turned on or off. Once turned on, it is reset either through a call to [setAlarmState()](https://github.com/Zanduino/MCP7940/wiki/setAlarmState()) or [setAlarm()](https://github.com/Zanduino/MCP7940/wiki/setAlarm()).
 
 ***
 

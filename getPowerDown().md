@@ -1,5 +1,5 @@
 _(**MCP7940N only**)_  
-This function will return a "[DateTime](https://github.com/SV-Zanshin/MCP7940/wiki/DateTimeClass)" class representing the datetime when the first power failure occurred. This value is kept until the power failure flag is removed using [clearPowerFail()](https://github.com/SV-Zanshin/MCP7940/wiki/clearPowerFail()). The MCP7940N does not store the seconds at which a failure occurred and also does not store the year, these values are set to 0 in the returned class.
+This function will return a "[DateTime](https://github.com/Zanduino/MCP7940/wiki/DateTimeClass)" class representing the datetime when the first power failure occurred. This value is kept until the power failure flag is removed using [clearPowerFail()](https://github.com/Zanduino/MCP7940/wiki/clearPowerFail()). The MCP7940N does not store the seconds at which a failure occurred and also does not store the year, these values are set to 0 in the returned class.
 
 ***
 

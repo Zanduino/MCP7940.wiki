@@ -5,7 +5,7 @@ is not detected otherwise it returns true.
 
 The optional unsigned 16 bit integer "I2CSpeed" parameter allows the I2C bus to be initialized to either the default I2C_STANDARD_MODE of 100KHz or to I2C_FAST_MODE of 100KHz.
 
-If the multifunction pin is to be used it should have a pull-up resistor and it will be set to a high state until an alarm is raised, when it is pulled low. By default the MCP7940 does not active the oscillator on power up, meaning that the time function will be turned off until explicitly turned on by using either [deviceStart()](https://github.com/SV-Zanshin/MCP7940/wiki/deviceStart()) or setting the time using the [adjust()](https://github.com/SV-Zanshin/MCP7940/wiki/adjust()).
+If the multifunction pin is to be used it should have a pull-up resistor and it will be set to a high state until an alarm is raised, when it is pulled low. By default the MCP7940 does not active the oscillator on power up, meaning that the time function will be turned off until explicitly turned on by using either [deviceStart()](https://github.com/Zanduino/MCP7940/wiki/deviceStart()) or setting the time using the [adjust()](https://github.com/Zanduino/MCP7940/wiki/adjust()).
 
 ***
 

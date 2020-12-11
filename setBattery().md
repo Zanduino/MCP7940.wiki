@@ -1,5 +1,5 @@
 _(**MCP7940N only**)_  
-This function will turn on or off the battery backup mode of the MCP7940N. Power-on default is off. The state can be retrieved using [getBattery](https://github.com/SV-Zanshin/MCP7940/wiki/getBattery()).
+This function will turn on or off the battery backup mode of the MCP7940N. Power-on default is off. The state can be retrieved using [getBattery](https://github.com/Zanduino/MCP7940/wiki/getBattery()).
 
 ***
 

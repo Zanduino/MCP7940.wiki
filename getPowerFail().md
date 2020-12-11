@@ -1,5 +1,5 @@
 _(**MCP7940N only**)_  
-This function returns a boolean true if a power fail has occurred. The MCP7940N sets this flag upon power failure and also stores the datetime when the failure occurred and when the power was restored.  These values remain in memory and are not overwritten even if subsequent power failures occur. They are only cleared when the power fail flag is reset using  [clearPowerFail](https://github.com/SV-Zanshin/MCP7940/wiki/clearPowerFail()).
+This function returns a boolean true if a power fail has occurred. The MCP7940N sets this flag upon power failure and also stores the datetime when the failure occurred and when the power was restored.  These values remain in memory and are not overwritten even if subsequent power failures occur. They are only cleared when the power fail flag is reset using  [clearPowerFail](https://github.com/Zanduino/MCP7940/wiki/clearPowerFail()).
 
 ***
 

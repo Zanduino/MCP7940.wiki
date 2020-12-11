@@ -1,4 +1,4 @@
-Sample Arduino sketch to demonstrate setting and using the two alarms on the MCP7940. For a detailed breadboard setup description see the [SetAndCalibrate.ino](https://github.com/SV-Zanshin/MCP7940/wiki/SetAndCalibrate.ino) page.
+Sample Arduino sketch to demonstrate setting and using the two alarms on the MCP7940. For a detailed breadboard setup description see the [SetAndCalibrate.ino](https://github.com/Zanduino/MCP7940/wiki/SetAndCalibrate.ino) page.
 
 # Program Overview
 This sketch will only work correctly when using a MCP7940N. This example assumes that the Arduino and the MCP7940N are on the same power supply and that a separate battery-backup supply is going to the vBat and negative pins.

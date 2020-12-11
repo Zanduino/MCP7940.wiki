@@ -2,12 +2,12 @@ Sample Arduino sketch to demonstrate setting, reading and calibrating an attache
 
 # Sample circuit
 The image below shows the breadboard layout that I used for this sample program.
-<img src="https://github.com/SV-Zanshin/MCP7940/blob/master/Images/MCP7940_bb.png" width="60%" align="center" /><br>
+<img src="https://github.com/Zanduino/MCP7940/blob/master/Images/MCP7940_bb.png" width="60%" align="center" /><br>
 
 ## Program Overview
 The sketch has been tested on Arduino Micro and ATMega 2560 and uses the serial port at 115200 baud. It starts off by initializing the serial interface and instantiates and initializes the MCP7940 with the date/time that the library was pre-compiled (note that this might be earlier than when the sketch was compiled, which can lead to confusion). The sketch makes use of the sprintf() function to print out the date/time since this function allows formatting leading zeroes, which the Serial.print() function does not. The program outputs the date/time to the display every second and also toggles the Arduino builtin LED every second.
 The date/time can be set by entering the command "SETDATE yyyy-mm-dd hh:nn:ss" in the serial monitor and sending it to the Arduino. The command is not case sensitive, but the date and time must be entered as shown above otherwise the command will be rejected. The program also accepts the command "CALDATE yyyy-mm-dd hh:nn:ss" which will perform a calibration.
 
 ## Details
-Calibration is somewhat difficult, as the RTC is generally quite accurate and it can take hours or days for the RTC to differ from the correct time by more than one second. But the sketch allows an exemplary calibration to be done; see the example sketch [CalibrateFromGPS](https://github.com/SV-Zanshin/MCP7940/wiki/CalibrateFromGPS.ino) for an example of how to use a connected GPS device to continually monitor the date/time and to automatically set a calibration adjustment when a difference is detected.
+Calibration is somewhat difficult, as the RTC is generally quite accurate and it can take hours or days for the RTC to differ from the correct time by more than one second. But the sketch allows an exemplary calibration to be done; see the example sketch [CalibrateFromGPS](https://github.com/Zanduino/MCP7940/wiki/CalibrateFromGPS.ino) for an example of how to use a connected GPS device to continually monitor the date/time and to automatically set a calibration adjustment when a difference is detected.
 

@@ -1,4 +1,4 @@
-The DateTime class (as well as the related [TimeSpan class](https://github.com/SV-Zanshin/MCP7940/wiki/TimeSpanClass)) have been taken from Adafruit's [RTClib](https://github.com/adafruit/RTClib) which in turn was forked from Jeelab's [RTClib](https://github.com/jcw/rtclib).
+The DateTime class (as well as the related [TimeSpan class](https://github.com/Zanduino/MCP7940/wiki/TimeSpanClass)) have been taken from Adafruit's [RTClib](https://github.com/adafruit/RTClib) which in turn was forked from Jeelab's [RTClib](https://github.com/jcw/rtclib).
 The DateTime class encompasses the definitions needed to store and manipulate a date with time. It does not cater for time zones or fractions of a second or leapseconds, but does handle leap years.
 
 Several methods can be used to instantiate this class with a datetime:

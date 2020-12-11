@@ -1,4 +1,4 @@
-Function returns the value of the MCP7940's day-of-week setting as an integer from 1 to 7. The day-of-week value can be  set to 1-7 by software. The library will set this when using [adjust()](https://github.com/SV-Zanshin/MCP7940/wiki/adjust()) to a value representing Monday as 1 and Sunday as to 7. The value can be changed using [weekdayWrite()](https://github.com/SV-Zanshin/MCP7940/wiki/weekdayWrite()) with no effect to the RTC's DateTime value.
+Function returns the value of the MCP7940's day-of-week setting as an integer from 1 to 7. The day-of-week value can be  set to 1-7 by software. The library will set this when using [adjust()](https://github.com/Zanduino/MCP7940/wiki/adjust()) to a value representing Monday as 1 and Sunday as to 7. The value can be changed using [weekdayWrite()](https://github.com/Zanduino/MCP7940/wiki/weekdayWrite()) with no effect to the RTC's DateTime value.
 
 ***
 

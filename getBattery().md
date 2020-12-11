@@ -1,5 +1,5 @@
 _(**MCP7940N only**)_  
-This function will return true if the battery backup flag is set in the MCP7940N. By default the battery backup mode is turned off on power-up, the state needs to be enabled using [setBattery](https://github.com/SV-Zanshin/MCP7940/wiki/setBattery()).
+This function will return true if the battery backup flag is set in the MCP7940N. By default the battery backup mode is turned off on power-up, the state needs to be enabled using [setBattery](https://github.com/Zanduino/MCP7940/wiki/setBattery()).
 
 ***
 

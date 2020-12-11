@@ -1,4 +1,4 @@
-This function returns the current RTC date and time as a "[DateTime Class](https://github.com/SV-Zanshin/MCP7940/wiki/DateTimeClass)" class. It is the only function that reads the RTC datetime value.
+This function returns the current RTC date and time as a "[DateTime Class](https://github.com/Zanduino/MCP7940/wiki/DateTimeClass)" class. It is the only function that reads the RTC datetime value.
 
 ***
 
