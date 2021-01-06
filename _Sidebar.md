@@ -35,8 +35,8 @@
 [setBattery()](https://github.com/Zanduino/MCP7940/wiki/setBattery())  
 [getPowerDown()](https://github.com/Zanduino/MCP7940/wiki/getPowerDown())  
 [getPowerUp()](https://github.com/Zanduino/MCP7940/wiki/getPowerUp())  
-[readEUI() {MCP79400/01/02}](https://github.com/Zanduino/MCP7940/wiki/readEUI())  
-[writEUI() {MCP79400/01/02}](https://github.com/Zanduino/MCP7940/wiki/writeEUI())  
+[readEUI() {00/01/02 only}](https://github.com/Zanduino/MCP7940/wiki/readEUI())  
+[writEUI() {00/01/02 only}](https://github.com/Zanduino/MCP7940/wiki/writeEUI())  
 ## Public Variables
 -none-    
 ## Example Programs
