@@ -21,7 +21,7 @@ This function is used to set the RTC date and time. When called with no paramete
       Serial.print("Hour:   ");Serial.println(now.hour());
       Serial.print("Minute: ");Serial.println(now.minute());
       Serial.print("Second: ");Serial.println(now.second());
-      MCP7940.adjust(DateTime(2017,8,5,18,19,20));; // Set the RTC to "2017-08-05 18:19:20"
+      MCP7940.adjust(DateTime(2017,8,5,18,19,20)); // Set the RTC to "2017-08-05 18:19:20"
       Serial.print("Year:   ");Serial.println(now.year());
       Serial.print("Month:  ");Serial.println(now.month());
       Serial.print("Day:    ");Serial.println(now.day());
